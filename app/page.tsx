@@ -184,8 +184,57 @@ export default function Home() {
           </div>
         </div>
 
+        {/* CSP Generator CTA */}
+        <div className="mt-8 p-6 bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 rounded-xl text-left">
+          <div className="flex items-start gap-4">
+            <div className="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center flex-shrink-0">
+              <svg
+                className="w-6 h-6 text-emerald-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"
+                />
+              </svg>
+            </div>
+            <div className="flex-1">
+              <h3 className="font-semibold text-slate-900 mb-1">
+                Need to create a CSP from scratch?
+              </h3>
+              <p className="text-sm text-slate-600 mb-3">
+                Our CSP Generator scans your webpage and automatically creates a
+                tailored Content Security Policy based on your resources.
+              </p>
+              <button
+                onClick={() => router.push("/generate")}
+                className="inline-flex items-center gap-2 px-4 py-2 bg-emerald-600 text-white text-sm font-medium rounded-lg hover:bg-emerald-700 transition-colors"
+              >
+                Generate CSP
+                <svg
+                  className="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M13 7l5 5m0 0l-5 5m5-5H6"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
         {/* What is CSP */}
-        <div className="mt-8 p-4 bg-slate-50 rounded-lg text-left">
+        <div className="mt-6 p-4 bg-slate-50 rounded-lg text-left">
           <h3 className="font-medium text-slate-900 mb-2">
             What is Content Security Policy?
           </h3>
