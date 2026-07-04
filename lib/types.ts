@@ -1,6 +1,14 @@
 // CSP Directive types
 export type RiskLevel = "critical" | "high" | "medium" | "low" | "info";
 
+// Re-export CSP generator types for convenience
+export type {
+  GeneratedCSP,
+  GeneratedDirective,
+  CSPRecommendation,
+  CSPGeneratorOptions,
+} from "./csp-generator";
+
 export interface CSPDirective {
   name: string;
   values: string[];
